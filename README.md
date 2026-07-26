@@ -1,1 +1,1 @@
-# JCastle94.github.io
+![Deploy Website](https://github.com/<username>/<repository>/actions/workflows/deploy.yml/badge.svg)
