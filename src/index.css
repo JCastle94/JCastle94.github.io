@@ -1,8 +1,2 @@
 /* src/index.css - simplified */
 @import "tailwindcss";
-
-@layer base {
-  body {
-    min-height: 100vh;
-  }
-}
