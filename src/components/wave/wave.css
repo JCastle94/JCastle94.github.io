@@ -1,0 +1,15 @@
+.wave-icon {
+  animation: gentle-wave 3s infinite;
+  transform-origin: bottom left;
+}
+
+@keyframes gentle-wave {
+  0%   { transform: rotate(0deg); }
+  10%  { transform: rotate(0deg); }
+  20%  { transform: rotate(-18deg); }
+  35%  { transform: rotate(18deg); }
+  45%  { transform: rotate(-12deg); }
+  55%  { transform: rotate(12deg); }
+  60%  { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}
