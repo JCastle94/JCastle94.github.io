@@ -3,7 +3,7 @@ import type { JobEntry } from "../components/experienceSection";
 export const JOBS_LIST: JobEntry[] = [
   {
     company: "Praos Health",
-    title: "Software Engineer",
+    title: "Senior Software Engineer",
     period: "April 2025 - March 2026",
     url: "https://praoshealth.com/",
     description: [
