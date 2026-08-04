@@ -18,13 +18,6 @@ export const SUMMARY: (string | React.ReactNode)[] = [
         bot too, because apparently monitoring a community channel is exactly my
         kind of problem to solve. Most recently, I worked on healthcare
         credentialing workflows and multi-platform data sync.`,
-  `My journey started at Liveshopper Sassie building Angular Material
-        interfaces and admin tools. From there, I spent four years at eFuse in
-        esports, integrating Twitch, Discord, Riot, and Epic APIs so gamers
-        could link accounts, share clips, and track their stats. Built a Discord
-        bot too, because apparently monitoring a community channel is exactly my
-        kind of problem to solve. Most recently, I worked on healthcare
-        credentialing workflows and multi-platform data sync.`,
 ] as const;
 
 export const ACTIVITIES: ActivityProps[] = [
