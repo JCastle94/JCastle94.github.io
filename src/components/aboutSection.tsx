@@ -7,7 +7,7 @@ interface AboutSectionProps {
 }
 
 export interface ActivityProps {
-  interest: string;
+  interest: string | React.ReactNode;
   description: string;
 }
 

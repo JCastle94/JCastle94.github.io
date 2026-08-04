@@ -1,10 +1,10 @@
-import type { JobEntry } from "../components/experienceSection";
+import type { Entry } from "../components/entrySection";
 
-export const JOBS_LIST: JobEntry[] = [
+export const JOBS_LIST: Entry[] = [
   {
     company: "Praos Health",
-    title: "Senior Software Engineer",
-    period: "April 2025 - March 2026",
+    name: "Senior Software Engineer",
+    timeframe: "April 2025 - March 2026",
     url: "https://praoshealth.com/",
     description: [
       "Integrated Symplr by designing data models, API calls, and workflows enabling seamless bi-directional data flow and optimized synchronization across platforms",
@@ -27,8 +27,8 @@ export const JOBS_LIST: JobEntry[] = [
   },
   {
     company: "eFuse",
-    title: "Software Engineer",
-    period: "May 2021 - April 2025",
+    name: "Software Engineer",
+    timeframe: "May 2021 - April 2025",
     url: "https://efuse.gg/",
     description: [
       "Architected Sidekick frontend migration moving complex logic to backend for improved performance, security, and maintainability",
@@ -59,8 +59,8 @@ export const JOBS_LIST: JobEntry[] = [
   },
   {
     company: "Liveshopper Sassie",
-    title: "Junior Software Engineer",
-    period: "March 2018 - May 2021",
+    name: "Junior Software Engineer",
+    timeframe: "March 2018 - May 2021",
     url: "https://site.sassieshop.com/",
     description: [
       "Built client-facing website with data control and visualization tools enhancing user accessibility and functionality",

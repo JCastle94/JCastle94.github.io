@@ -1,5 +1,12 @@
+import {
+  AutoStoriesOutlined,
+  CottageOutlined,
+  HeadphonesOutlined,
+  VideogameAssetOutlined,
+} from "@mui/icons-material";
 import type { ActivityProps } from "../components/aboutSection";
 import WaveIcon from "../components/wave/wave";
+import { Box } from "@mui/material";
 
 export const SUMMARY: (string | React.ReactNode)[] = [
   <>
@@ -22,20 +29,36 @@ export const SUMMARY: (string | React.ReactNode)[] = [
 
 export const ACTIVITIES: ActivityProps[] = [
   {
-    interest: "Gaming",
+    interest: (
+      <Box className="flex items-center gap-1">
+        <VideogameAssetOutlined /> Gaming
+      </Box>
+    ),
     description:
       "grinding through the Souls series from Dark Souls 1 to Elden Ring, probably stuck on the same boss for the tenth time",
   },
   {
-    interest: "Reading",
+    interest: (
+      <Box className="flex items-center gap-1">
+        <AutoStoriesOutlined /> Reading
+      </Box>
+    ),
     description: "currently deep in Dungeon Crawler Carl (it's wild, read it)",
   },
   {
-    interest: "Music",
+    interest: (
+      <Box className="flex items-center gap-1">
+        <HeadphonesOutlined /> Music
+      </Box>
+    ),
     description: "Rare Americans on repeat lately",
   },
   {
-    interest: "Home projects",
+    interest: (
+      <Box className="flex items-center gap-1">
+        <CottageOutlined /> Gaming
+      </Box>
+    ),
     description:
       "halfway through renovating my house, which means I've replaced joists, repiped plumbing, and rewired half the place. Turns out construction is just debugging in real life",
   },

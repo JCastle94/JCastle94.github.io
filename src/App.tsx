@@ -4,10 +4,9 @@ import { AboutSection } from "./components/aboutSection";
 import { Nav } from "./components/nav";
 import { ACTIVITIES, SUMMARY } from "./data/aboutInfo";
 import { SOCIAL_LINKS_LIST } from "./data/socialInfo";
-import { WorkExperienceSection } from "./components/experienceSection";
+import { EntrySection } from "./components/entrySection";
 import { JOBS_LIST } from "./data/experienceInfo";
 import { PdfButton } from "./components/pdfButton";
-import { ProjectsSection } from "./components/projectSection";
 import { PROJECTS_LIST } from "./data/projectInfo";
 
 export const App = () => {
@@ -34,11 +33,15 @@ export const App = () => {
       </Box>
       <Box className="pb-18 md:w-1/2 mt-12 md:pt-8 sm:pb-12 flex-col gap-24 flex">
         <AboutSection id="about" activites={ACTIVITIES} summary={SUMMARY} />
-        <WorkExperienceSection id="experience" jobs={JOBS_LIST} />
+        <EntrySection id="experience" entries={JOBS_LIST} />
         <Box className="-mt-22">
           <PdfButton />
         </Box>
-        <ProjectsSection id="projects" projects={PROJECTS_LIST} />
+        <EntrySection
+          id="projects"
+          entries={PROJECTS_LIST}
+          title="Featured Projects"
+        />
       </Box>
     </Box>
   );
