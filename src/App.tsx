@@ -7,6 +7,8 @@ import { SOCIAL_LINKS_LIST } from "./data/socialInfo";
 import { WorkExperienceSection } from "./components/experienceSection";
 import { JOBS_LIST } from "./data/experienceInfo";
 import { PdfButton } from "./components/pdfButton";
+import { ProjectsSection } from "./components/projectSection";
+import { PROJECTS_LIST } from "./data/projectInfo";
 
 export const App = () => {
   return (
@@ -21,7 +23,7 @@ export const App = () => {
             I build full-stack applications with Node.js, TypeScript, and React.
           </Typography>
           <Nav
-            ids={["about", "experience"]}
+            ids={["about", "experience", "projects"]}
             className="pt-16"
             sx={{
               display: { xs: "none", md: "flex" },
@@ -36,6 +38,7 @@ export const App = () => {
         <Box className="-mt-22">
           <PdfButton />
         </Box>
+        <ProjectsSection id="projects" projects={PROJECTS_LIST} />
       </Box>
     </Box>
   );
