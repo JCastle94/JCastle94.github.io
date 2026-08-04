@@ -30,7 +30,7 @@ export const SUMMARY: (string | React.ReactNode)[] = [
 export const ACTIVITIES: ActivityProps[] = [
   {
     interest: (
-      <Box className="flex items-center gap-1">
+      <Box className="flex items-center gap-2">
         <VideogameAssetOutlined /> Gaming
       </Box>
     ),
@@ -39,7 +39,7 @@ export const ACTIVITIES: ActivityProps[] = [
   },
   {
     interest: (
-      <Box className="flex items-center gap-1">
+      <Box className="flex items-center gap-2">
         <AutoStoriesOutlined /> Reading
       </Box>
     ),
@@ -47,7 +47,7 @@ export const ACTIVITIES: ActivityProps[] = [
   },
   {
     interest: (
-      <Box className="flex items-center gap-1">
+      <Box className="flex items-center gap-2">
         <HeadphonesOutlined /> Music
       </Box>
     ),
@@ -55,7 +55,7 @@ export const ACTIVITIES: ActivityProps[] = [
   },
   {
     interest: (
-      <Box className="flex items-center gap-1">
+      <Box className="flex items-center gap-2">
         <CottageOutlined /> Home Projects
       </Box>
     ),
