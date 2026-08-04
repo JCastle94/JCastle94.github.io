@@ -53,7 +53,7 @@ export const PROJECTS_LIST: Entry[] = [
     name: "Sidekick",
     tagline: "Esports community & engagement platform",
     description: [
-      "Led a complete frontend rewrite, migrating complex state logic to the backend for improved security and maintainability. Built a custom Discord bot for real-time channel monitoring and community management. Integrated Twitch API to fetch user clips and enable automated posting to chat, increasing creator engagement by 30%.",
+      "Led a complete frontend rewrite, migrating complex state logic to the backend for improved security and maintainability. Built a custom Discord bot for real-time channel monitoring and community management. Integrated Twitch API to fetch user clips and enable automated posting to chat, increasing creator engagement.",
     ],
     technologies: [
       "React",
