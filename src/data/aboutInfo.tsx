@@ -56,7 +56,7 @@ export const ACTIVITIES: ActivityProps[] = [
   {
     interest: (
       <Box className="flex items-center gap-1">
-        <CottageOutlined /> Gaming
+        <CottageOutlined /> Home Projects
       </Box>
     ),
     description:
