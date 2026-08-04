@@ -1,113 +1,43 @@
-import {
-  Box,
-  Grid,
-  IconButton,
-  List,
-  ListItem,
-  ListItemText,
-  Typography,
-} from "@mui/material";
-import WaveIcon from "./components/wave/wave";
-import { GitHub, LinkedIn } from "@mui/icons-material";
+import { Box, Typography } from "@mui/material";
+import { Socials } from "./components/socials";
+import { AboutSection } from "./components/aboutSection";
 import { Nav } from "./components/nav";
+import { ACTIVITIES, SUMMARY } from "./data/aboutInfo";
+import { SOCIAL_LINKS_LIST } from "./data/socialInfo";
+import { WorkExperienceSection } from "./components/experienceSection";
+import { JOBS_LIST } from "./data/experienceInfo";
+import { PdfButton } from "./components/pdfButton";
 
-export const App: React.FC = () => {
+export const App = () => {
   return (
-    <Grid container spacing={5} className="p-14 h-screen">
-      <Grid size={6} className="justify-between flex flex-col">
-        <Box className="flex flex-col gap-6">
-          <Box className="flex flex-col gap-2">
-            <Typography variant="h4" style={{ fontWeight: "bold" }}>
-              Jaden Castle
-            </Typography>
-            <Typography variant="h5">Full-Stack Engineer</Typography>
-          </Box>
-          <Typography variant="h6" className="opacity-55">
+    <Box className="md:flex px-12">
+      <Box className="pt-18 md:py-18 md:w-1/2 md:sticky md:top-0 md:h-screen md:flex md:flex-col md:justify-between md:pr-4">
+        <Box className="flex flex-col gap-2 mb-6">
+          <Typography variant="h3" style={{ fontWeight: "bold" }}>
+            Jaden Castle
+          </Typography>
+          <Typography variant="h5">Full-Stack Engineer</Typography>
+          <Typography variant="h6" className="opacity-55 pt-4">
             I build full-stack applications with Node.js, TypeScript, and React.
           </Typography>
+          <Nav
+            ids={["about", "experience"]}
+            className="pt-16"
+            sx={{
+              display: { xs: "none", md: "flex" },
+            }}
+          />
         </Box>
-        <Nav ids={["about", "projects", "contact"]} />
-        <Box className="flex gap-2">
-          <IconButton
-            aria-label="github"
-            href="https://github.com/JCastle94"
-            target="_blank"
-          >
-            <GitHub />
-          </IconButton>
-          <IconButton
-            color="default"
-            aria-label="LinkedIn"
-            href="https://www.linkedin.com/in/jaden-castle-a6483aa4/"
-            target="_blank"
-          >
-            <LinkedIn />
-          </IconButton>
+        <Socials socialList={SOCIAL_LINKS_LIST} />
+      </Box>
+      <Box className="pb-18 md:w-1/2 mt-12 md:pt-8 sm:pb-12 flex-col gap-24 flex">
+        <AboutSection id="about" activites={ACTIVITIES} summary={SUMMARY} />
+        <WorkExperienceSection id="experience" jobs={JOBS_LIST} />
+        <Box className="-mt-22">
+          <PdfButton />
         </Box>
-      </Grid>
-
-      <Grid size={6}>
-        <Box className="flex flex-col gap-4">
-          <Typography variant="body1">
-            <WaveIcon className="mb-1" /> Hey there! I'm Jaden Castle. I build
-            things that connect people to data.
-          </Typography>
-
-          <Typography variant="body1">
-            I'm a Full-Stack Engineer with 8 years of experience building secure
-            backends, complex API integrations, and responsive frontends. I take
-            pride in simplifying complexity—whether that's refactoring messy
-            interfaces, migrating logic to the right layer, or just making sure
-            authentication doesn't break when a microservice decides to go
-            offline.
-          </Typography>
-
-          <Typography variant="body1">
-            My journey started at Liveshopper Sassie building Angular Material
-            interfaces and admin tools. From there, I spent four years at eFuse
-            in esports, integrating Twitch, Discord, Riot, and Epic APIs so
-            gamers could link accounts, share clips, and track their stats.
-            Built a Discord bot too, because apparently monitoring a community
-            channel is exactly my kind of problem to solve. Most recently, I
-            worked on healthcare credentialing workflows and multi-platform data
-            sync.
-          </Typography>
-
-          <Typography variant="body1">When I'm not working:</Typography>
-
-          <List disablePadding>
-            <ListItem disableGutters>
-              <ListItemText
-                primary={<strong>Gaming</strong>}
-                secondary="grinding through the Souls series from Dark Souls 1 to Elden Ring, probably stuck on the same boss for the tenth time"
-              />
-            </ListItem>
-            <ListItem disableGutters>
-              <ListItemText
-                primary={<strong>Reading</strong>}
-                secondary="currently deep in Dungeon Crawler Carl (it's wild, read it)"
-              />
-            </ListItem>
-            <ListItem disableGutters>
-              <ListItemText
-                primary={<strong>Music</strong>}
-                secondary="Rare Americans on repeat lately"
-              />
-            </ListItem>
-            <ListItem disableGutters>
-              <ListItemText
-                primary={<strong>Home projects</strong>}
-                secondary="halfway through renovating my house, which means I've replaced joists, repiped plumbing, and rewired half the place. Turns out construction is just debugging in real life"
-              />
-            </ListItem>
-          </List>
-
-          <Typography variant="body1" sx={{ mt: 2 }}>
-            I'm currently looking for my next challenge. Hit me up!
-          </Typography>
-        </Box>
-      </Grid>
-    </Grid>
+      </Box>
+    </Box>
   );
 };
 

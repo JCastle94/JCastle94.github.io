@@ -5,11 +5,11 @@ const getDesignTokens = (mode: "light" | "dark") => ({
     mode,
     ...(mode === "light"
       ? {
-          primary: { main: "#6d4aff" },
+          primary: { main: "#0080ff" },
           background: { default: "#ffffff", paper: "#f5f5f5" },
         }
       : {
-          primary: { main: "#6d4aff" },
+          primary: { main: "#0080ff" },
           background: { default: "#011627", paper: "#191970" },
         }),
   },
